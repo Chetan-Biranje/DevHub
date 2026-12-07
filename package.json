@@ -6,7 +6,7 @@
     "dev": "node --env-file-if-exists=.env node_modules/next/dist/bin/next dev apps/web",
     "build": "node --env-file-if-exists=.env node_modules/next/dist/bin/next build apps/web",
     "start": "node --env-file-if-exists=.env node_modules/next/dist/bin/next start apps/web",
-    "lint": "eslint apps packages tests",
+    "lint": "eslint apps packages src tests",
     "typecheck": "tsc -p apps/web --noEmit",
     "test": "vitest run tests/unit",
     "test:e2e": "playwright test",

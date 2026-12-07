@@ -1,8 +1,0 @@
-name: Feature request
-description: Propose a workspace improvement
-body:
-  - type: textarea
-    attributes:
-      label: Workflow and desired outcome
-    validations:
-      required: true

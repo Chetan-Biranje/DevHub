@@ -9,3 +9,9 @@ test-results/
 coverage/
 
 packages/database/generated/
+
+out/
+dist/
+*.log
+.DS_Store
+Thumbs.db

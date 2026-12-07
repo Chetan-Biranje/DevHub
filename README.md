@@ -15,8 +15,30 @@ The stack is Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Prisma and Re
 | [Roadmap](docs/ROADMAP.md) | Release sequence and dependency gates |
 | [Integration guide](docs/INTEGRATIONS.md) | Provider contracts and safety requirements |
 
+## Install and use
+
+Use Node.js 24. Follow the [installation guide](docs/INSTALL.md) to configure PostgreSQL, Redis and GitHub OAuth, then run:
+
+```sh
+npm ci
+npm run db:migrate
+npm run dev
+```
+
+Open http://localhost:3000, sign in with GitHub, and choose **Repositories**. Open a repository to view its branches, commits or workflow runs. See the [starter example](docs/getting-started.md) for a command that runs without credentials.
+
+## Screenshots
+
+Dashboard screenshots are pending.
+
 ## Checks
 
 Run `npm run lint`, `npm run typecheck`, `npm test` and `npm run build`. Run `npx playwright install chromium` followed by `npm run test:e2e` for the browser and accessibility checks.
 
-Apache-2.0. See [LICENSE](LICENSE), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
