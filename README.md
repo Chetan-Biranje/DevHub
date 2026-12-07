@@ -15,7 +15,7 @@ The stack is Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Prisma and Re
 | [Roadmap](docs/ROADMAP.md) | Release sequence and dependency gates |
 | [Integration guide](docs/INTEGRATIONS.md) | Provider contracts and safety requirements |
 
-## Install and use
+## Quick start
 
 Use Node.js 24. Follow the [installation guide](docs/INSTALL.md) to configure PostgreSQL, Redis and GitHub OAuth, then run:
 
@@ -42,3 +42,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md
 ## License
 
 [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.
+
+## First contribution
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow. Start with [this documentation issue](https://github.com/Chetan-Biranje/DevHub/issues/2).
