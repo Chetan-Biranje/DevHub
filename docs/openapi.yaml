@@ -1,0 +1,80 @@
+openapi: 3.1.0
+info:
+  title: DevHub API
+  version: 0.1.0
+paths:
+  /api/v1/health:
+    get:
+      operationId: liveness
+      summary: Check process liveness
+      responses:
+        '200':
+          description: Running
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status: {type: string, const: ok}
+  /api/v1/repositories:
+    get:
+      operationId: listOwnedRepositories
+      summary: List or search GitHub repositories owned by the active account
+      security:
+        - session: []
+      parameters:
+        - name: q
+          in: query
+          schema: {type: string, maxLength: 100}
+        - name: page
+          in: query
+          schema: {type: integer, minimum: 1, maximum: 999, default: 1}
+      responses:
+        '200':
+          description: Public repository page
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, more]
+                properties:
+                  data:
+                    type: array
+                    items: {$ref: '#/components/schemas/Repository'}
+                  more: {type: boolean}
+        '401': {$ref: '#/components/responses/Error'}
+        '422': {$ref: '#/components/responses/Error'}
+        '429': {$ref: '#/components/responses/Error'}
+        '503': {$ref: '#/components/responses/Error'}
+components:
+  securitySchemes:
+    session:
+      type: apiKey
+      in: cookie
+      name: devhub_session
+  responses:
+    Error:
+      description: The request could not be fulfilled
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [error]
+            properties:
+              error: {type: string}
+  schemas:
+    Repository:
+      type: object
+      required: [id, full_name, html_url, stargazers_count, default_branch, archived, fork, updated_at]
+      properties:
+        id: {type: integer}
+        full_name: {type: string}
+        description: {type: [string, 'null']}
+        html_url: {type: string, format: uri}
+        stargazers_count: {type: integer}
+        language: {type: [string, 'null']}
+        default_branch: {type: string}
+        archived: {type: boolean}
+        fork: {type: boolean}
+        updated_at: {type: string, format: date-time}

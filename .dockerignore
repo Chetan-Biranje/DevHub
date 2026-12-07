@@ -1,0 +1,9 @@
+node_modules
+**/.next
+.env*
+.git
+playwright-report
+test-results
+*.tsbuildinfo
+
+packages/database/generated/
