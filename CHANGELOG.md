@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — Unreleased
+## v0.1.0 — Unreleased
 
 - Added the ShadeX workspace shell, color themes and workspace search.
 - Added GitHub OAuth and read-only public repositories, profile, stars, issues, pull requests and repository activity.
