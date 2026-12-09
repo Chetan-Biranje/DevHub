@@ -29,7 +29,9 @@ Open http://localhost:3000, sign in with GitHub, and choose **Repositories**. Op
 
 ## Screenshots
 
-Dashboard screenshots are pending.
+![DevHub home screen in dark mode, showing the workspace navigation and GitHub setup](docs/images/dashboard.jpg)
+
+DevHub home screen before connecting a GitHub account.
 
 ## Checks
 
