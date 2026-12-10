@@ -46,3 +46,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md
 ## First contribution
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow. Start with [this documentation issue](https://github.com/Chetan-Biranje/DevHub/issues/2).
+
+## AI assistance
+
+AI tools may assist with work in this repository. Contributors should review and verify AI-assisted changes before submitting them.
